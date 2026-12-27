@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!--
+  سایت شخصی @leilawalz — دو زبانه (FA/EN) با پشتیبانی کامل RTL/LTR
+  تمام متن‌ها و پروژه‌ها از assets/js/data.js خوانده می‌شوند.
+-->
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title data-i18n="pageTitle">@leilawalz | سایت شخصی</title>
+  <meta name="description" data-i18n="metaDescription" content="سایت شخصی و نمونه کارهای leilawalz؛ دانشجو و توسعه‌دهنده در مسیر یادگیری.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- پس‌زمینه نرم و درخشان -->
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>@leilawalz</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">درباره</a>
+        <a href="#projects" data-i18n="navProjects">پروژه‌ها</a>
+        <a href="#skills" data-i18n="navSkills">مهارت‌ها</a>
+        <a href="#contact" data-i18n="navContact">ارتباط</a>
+      </nav>
+
+      <div class="controls">
+        <button type="button" id="langToggle" class="ctrl-btn" aria-label="Switch language" title="FA / EN">EN</button>
+        <button type="button" id="themeToggle" class="ctrl-btn icon-btn" aria-label="Toggle theme" title="Theme">◐</button>
+        <button type="button" id="menuToggle" class="ctrl-btn icon-btn menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== Hero ==================== -->
+    <section class="hero section">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="badge"><span class="badge-dot"></span><span data-i18n="heroBadge">در حال یادگیری و ساختن 🎯</span></span>
+          <h1>
+            <span class="hello" data-i18n="heroHello">سلام، من</span>
+            <span class="gradient-text" data-dynamic="handle">@leilawalz</span>
+            <span data-i18n="heroSuffix">هستم 👋</span>
+          </h1>
+          <p class="hero-role" data-i18n="heroRole">دانشجو و توسعه‌دهنده در مسیر یادگیری وب</p>
+          <p class="hero-desc" data-i18n="heroDesc">اینجا پروژه‌های تمرینی، تجربه‌ها و کارهایی رو می‌ذارم که قدم‌به‌قدم یاد می‌گیرم و می‌سازم. هر بازخوردی برام ارزشمنده.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="btnProjects">ببین پروژه‌هام رو →</a>
+            <a class="btn btn-ghost" id="heroGithub" href="https://github.com/leilawalz" target="_blank" rel="noopener noreferrer" data-i18n="btnGithub">گیتهاب ↗</a>
+          </div>
+
+          <div class="hero-meta">
+            <a href="https://github.com/leilawalz?tab=followers" target="_blank" rel="noopener noreferrer">
+              <img src="https://img.shields.io/github/followers/leilawalz?style=flat-square&label=Followers&color=7c3aed" alt="GitHub followers" loading="lazy">
+            </a>
+            <a href="https://github.com/leilawalz?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <img src="https://img.shields.io/github/repos/leilawalz?style=flat-square&label=Repos&color=06b6d4" alt="GitHub repositories" loading="lazy">
+            </a>
+          </div>
+        </div>
+
+        <!-- کارت معرفی کوتاه در کنار متن -->
+        <div class="hero-card" aria-hidden="false">
+          <div class="card-top">
+            <span class="card-dots"><i></i><i></i><i></i></span>
+            <span class="card-title">about.md</span>
+          </div>
+          <pre class="code-card"><code><span class="c-key">name</span>: <span class="c-val" data-dynamic="displayName">Leila</span>
+<span class="c-key">role</span>: <span class="c-val" data-i18n="cardRole">Student &amp; aspiring developer</span>
+<span class="c-key">stack</span>: [HTML, CSS, JS, Git]
+<span class="c-key">status</span>: <span class="c-green" data-i18n="cardStatus">learning &amp; building ✨</span>
+<span class="c-key">domain</span>: <span class="c-cyan">leilalz.ir</span>
+<span class="c-key">location</span>: <span class="c-val" data-i18n="cardLocation">🌍 Internet</span></code></pre>
+          <div class="card-footer">
+            <span class="pulse"></span>
+            <span data-i18n="cardFooter">متن رو از data.js ویرایش کن</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== About ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="eyebrowAbout">01 / درباره من</span>
+          <h2 data-i18n="aboutTitle">یه معرفی کوتاه</h2>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p data-i18n="aboutP1">دانشجو هستم و مسیر توسعه وب رو از صفر شروع کردم. به ساخت رابط‌های کاربری تمیز، رسپانسیو و با جزئیات درست علاقه دارم.</p>
+            <p data-i18n="aboutP2">هر پروژه برام یه فرصت یادگیریه: از ساخت یه صفحه ساده تا کار با Git، GitHub Pages و دامنه اختصاصی. این متن رو می‌تونی به‌راحتی در docs/assets/js/data.js تغییر بدی.</p>
+            <div class="chips" id="learningChips"></div>
+          </div>
+          <div class="panel stats-panel">
+            <div class="stat"><strong>🌱</strong><span data-i18n="stat1">همیشه در حال یادگیری</span></div>
+            <div class="stat"><strong>📦</strong><span data-i18n="stat2">پروژه‌های تمرینی و عملی</span></div>
+            <div class="stat"><strong>🤝</strong><span data-i18n="stat3">باز به بازخورد و همکاری</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Projects ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="eyebrowProjects">02 / نمونه کارها</span>
+          <h2 data-i18n="projectsTitle">پروژه‌ها</h2>
+          <p class="section-sub" data-i18n="projectsSub">پروژه‌هایی از ریپوهای عمومی گیتهابم به‌علاوه کارهای معرفی‌شده در data.js</p>
+        </div>
+
+        <div class="filters" id="filters" role="group" aria-label="Project filters">
+          <button type="button" class="filter active" data-filter="all" data-i18n="filterAll">همه</button>
+          <button type="button" class="filter" data-filter="web" data-i18n="filterWeb">وب</button>
+          <button type="button" class="filter" data-filter="practice" data-i18n="filterPractice">تمرینی</button>
+          <button type="button" class="filter" data-filter="tool" data-i18n="filterTool">ابزار / کد</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- کارت‌ها توسط main.js ساخته می‌شوند -->
+        </div>
+        <p class="projects-empty" id="projectsEmpty" hidden data-i18n="projectsEmpty">هنوز پروژه‌ای اضافه نشده؛ به محض ساخت ریپو عمومی اینجا ظاهر میشه.</p>
+      </div>
+    </section>
+
+    <!-- ==================== Skills ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="eyebrowSkills">03 / مهارت‌ها</span>
+          <h2 data-i18n="skillsTitle">مهارت‌ها و ابزارها</h2>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== Contact ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span class="eyebrow" data-i18n="eyebrowContact">04 / ارتباط</span>
+          <h2 data-i18n="contactTitle">باهم حرف بزنیم؟</h2>
+          <p data-i18n="contactDesc">اگر سؤالی، پیشنهادی یا بازخوردی داری، خوشحال میشم پیام بدی.</p>
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <span data-dynamic="handle">@leilawalz</span> · <span data-i18n="footerMade">ساخته شده با GitHub Pages</span></span>
+      <a href="#top" data-i18n="footerTop">بازگشت به بالا ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
